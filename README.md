@@ -13,7 +13,7 @@ NOTE: This library is still in development. API changes may occur at any time.
 - NavMesh saving / loading
 - Pathfinding
 - Detour Crowd (Experimental)
-- GWT support
+- ~GWT support~
 - Debug rendering for libGDX
 
 ## Usage
