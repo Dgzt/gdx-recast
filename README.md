@@ -4,7 +4,7 @@
 gdx-recast is a library for libGDX that provides a bridge between libGDX and the Recast/Detour pathfinding libraries.
 This is possible by using [recast4j](https://github.com/ppiastucki/recast4j), a Java port of Recast/Detour.
 
-GWT is supported by using a forked version of recast4j, [gwt-recast](https://github.com/antzGames/gwt-recast4j) which has been modified to work with GWT.
+~GWT is supported by using a forked version of recast4j, [gwt-recast](https://github.com/antzGames/gwt-recast4j) which has been modified to work with GWT.~
 
 NOTE: This library is still in development. API changes may occur at any time.
 
