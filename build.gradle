@@ -24,7 +24,7 @@ apply plugin: 'com.vanniktech.maven.publish'
 
 // Changing this to 11 may be possible, but anything higher will restrict this library to being used on desktop only.
 // It may be possible to downgrade this to 1.7, but then you need to avoid using LWJGL3 within this library/its tests.
-sourceCompatibility = 1.8
+sourceCompatibility = 17
 
 //Obviously, change the next line to match your project name.
 def projectName = 'gdx-recast'
@@ -51,7 +51,7 @@ if (JavaVersion.current().isJava8Compatible()) {
 if(JavaVersion.current().isJava9Compatible()) {
     allprojects {
         tasks.withType(JavaCompile) {
-            options.release.set(8) // LWJGL3 needs Java 8 starting in libGDX 1.11.0, which forces tests to use Java 8 or higher.
+            options.release.set(17) // LWJGL3 needs Java 8 starting in libGDX 1.11.0, which forces tests to use Java 8 or higher.
         }
     }
 }
